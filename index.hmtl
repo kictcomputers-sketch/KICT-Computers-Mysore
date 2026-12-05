@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!DOCTYPE html>.
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -26,7 +26,7 @@ footer{background:#071d3b;color:white;text-align:center;padding:25px}
 </style>
 </head>
 <body>
-
+<h1>Welcome to KICT website</h1>
 <header>
 <h2>KICT | Karnataka Infotech</h2>
 <nav>
