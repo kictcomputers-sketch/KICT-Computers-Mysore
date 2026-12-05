@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karnataka Infotech | Computer Training Centre Mysore</title>
+<meta name="description" content="Karnataka Infotech Computer Training Centre in Mysore (Udayagiri & Raghavendra Nagar). Courses in Tally Prime + GST, Advanced Excel, Python, MS Office, Graphic Design, DTP & Kids Coding.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,sans-serif;color:#17243a;line-height:1.6;background:#ffffff}
+
+/* Header */
+header{background:#071d3b;color:white;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,0.2)}
+header h2{color:#fff;font-size:22px;margin:0}
+header span{color:#ffb900}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:600;font-size:15px;transition:color 0.2s}
+nav a:hover{color:#ffb900}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#071d3b 0%,#0879c9 100%);color:white;text-align:center;padding:80px 20px}
+.badge{display:inline-block;background:rgba(255,185,0,0.2);border:1px solid #ffb900;color:#ffb900;padding:5px 14px;border-radius:20px;font-size:14px;font-weight:bold;margin-bottom:15px}
+.hero h1{font-size:38px;margin-bottom:12px;line-height:1.2}
+.hero p{font-size:18px;max-width:650px;margin:0 auto 8px;opacity:0.95}
+.hero-btns{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-top:25px}
+
+/* Buttons */
+.btn{display:inline-block;background:#ffb900;color:#071d3b;padding:13px 26px;border-radius:6px;text-decoration:none;font-weight:bold;font-size:16px;border:none;cursor:pointer;transition:transform 0.2s,background 0.2s}
+.btn:hover{background:#ffc933;transform:translateY(-2px)}
+.btn-outline{background:transparent;color:#fff;border:2px solid #fff}
+.btn-outline:hover{background:#fff;color:#071d3b}
+.btn-sm{padding:9px 16px;font-size:14px;margin-top:12px}
+
+/* Sections */
+section{padding:60px 8%;text-align:center}
+h2.section-title{font-size:30px;margin-bottom:10px;color:#07549a}
+.section-sub{color:#526075;margin-bottom:32px;font-size:16px}
+
+/* Offer Banner */
+.offer{background:#fff4d6;border-top:3px solid #ffb900;border-bottom:3px solid #ffb900;padding:45px 20px}
+.offer h2{color:#d96b00;font-size:24px;margin-bottom:5px}
+.offer .discount{font-size:42px;font-weight:800;color:#071d3b;margin:5px 0}
+
+/* Highlights Strip */
+.highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;background:#f4f8fd;padding:30px 8%;text-align:center}
+.highlight-item strong{display:block;color:#07549a;font-size:18px}
+.highlight-item span{font-size:14px;color:#4a5568}
+
+/* Courses */
+.courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{padding:24px;background:#f1f6fc;border-radius:10px;box-shadow:0 3px 10px rgba(7,29,59,0.08);border-top:4px solid #0879c9;text-align:left;display:flex;flex-direction:column;justify-content:space-between}
+.card h3{color:#07549a;margin-bottom:8px;font-size:19px}
+.card p{font-size:14.5px;color:#334155}
+.tag{display:inline-block;background:#dcebfa;color:#07549a;font-size:12px;font-weight:bold;padding:3px 9px;border-radius:4px;margin-top:12px;align-self:flex-start}
+
+/* Branches */
+.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:950px;margin:0 auto}
+.branch-card{background:#f8fafc;border:1px solid #d9e4f2;border-radius:10px;padding:28px;text-align:left;box-shadow:0 3px 10px rgba(0,0,0,0.05)}
+.branch-card h3{color:#071d3b;margin-bottom:10px;font-size:21px}
+.branch-card p{margin-bottom:6px;color:#334155}
+
+/* Enquiry Form */
+.enquiry-box{max-width:540px;margin:0 auto;background:#f1f6fc;padding:30px;border-radius:12px;text-align:left;box-shadow:0 4px 14px rgba(7,29,59,0.1)}
+.form-group{margin-bottom:16px}
+.form-group label{display:block;font-weight:bold;margin-bottom:6px;color:#071d3b;font-size:14px}
+.form-group input,.form-group select{width:100%;padding:11px 12px;border:1px solid #cbd5e1;border-radius:6px;font-size:15px;font-family:inherit}
+.form-group input:focus,.form-group select:focus{outline:none;border-color:#0879c9}
+
+/* Contact & Footer */
+.contact-section{background:#0879c9;color:white}
+.contact-section h2{color:white}
+.phone-link{display:inline-block;font-size:30px;font-weight:bold;color:#ffb900;text-decoration:none;margin:10px 0}
+footer{background:#071d3b;color:#cbd5e1;text-align:center;padding:25px;font-size:14px}
+
+/* Floating WhatsApp */
+.wa-float{position:fixed;bottom:20px;right:20px;background:#25d366;color:white;padding:12px 18px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 4px 12px rgba(0,0,0,0.25);z-index:200;font-size:15px}
+.wa-float:hover{background:#20bd5a}
+
+@media(max-width:600px){
+  .hero h1{font-size:28px}
+  header{justify-content:center;gap:10px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h2><span>KICT</span> | Karnataka Infotech</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#branches">Branches</a>
+    <a href="#enquire">Enquire</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="badge">Admissions Open 2026–27 | Mysuru</div>
+  <h1>Welcome to Karnataka Infotech</h1>
+  <p>Build Your Future With Practical Computer & Digital Skills</p>
+  <p>ಕಂಪ್ಯೂಟರ್ ಶಿಕ್ಷಣದೊಂದಿಗೆ ನಿಮ್ಮ ಭವಿಷ್ಯವನ್ನು ರೂಪಿಸಿಕೊಳ್ಳಿ</p>
+  <div class="hero-btns">
+    <a class="btn" href="#enquire">ENQUIRE NOW</a>
+    <a class="btn btn-outline" href="tel:+918660211540">📞 Call 8660211540</a>
+  </div>
+</div>
+
+<div class="highlights">
+  <div class="highlight-item"><strong>100% Practical</strong><span>Hands-on Lab Training</span></div>
+  <div class="highlight-item"><strong>Flexible Timings</strong><span>Morning & Evening Batches</span></div>
+  <div class="highlight-item"><strong>Expert Faculty</strong><span>Individual Attention</span></div>
+  <div class="highlight-item"><strong>Certification</strong><span>Course Completion Certificate</span></div>
+</div>
+
+<section class="offer">
+  <h2>🎉 SPECIAL ADMISSION OFFER</h2>
+  <div class="discount">30% DISCOUNT</div>
+  <p>Limited Period Offer on All Job-Oriented Courses – Join Today!</p>
+  <a class="btn" style="margin-top:16px" href="https://wa.me/918660211540?text=Hello%20KICT%2C%20I%20want%20to%20claim%20the%2030%25%20Admission%20Offer." target="_blank">Claim Offer on WhatsApp</a>
+</section>
+
+<section id="courses">
+  <h2 class="section-title">Our Computer Courses | ನಮ್ಮ ಕೋರ್ಸ್‌ಗಳು</h2>
+  <p class="section-sub">Job-oriented and foundational computer courses for students, job seekers, and kids</p>
+  <div class="courses">
+    <div class="card"><div><h3>Tally Prime + GST</h3><p>Complete practical accounting, billing, inventory & GST return filing.</p></div><span class="tag">Job Oriented</span></div>
+    <div class="card"><div><h3>Advanced Excel</h3><p>Formulas, Pivot Tables, VLOOKUP/XLOOKUP, dashboards & MIS reporting.</p></div><span class="tag">Corporate Skill</span></div>
+    <div class="card"><div><h3>MS Office</h3><p>Essential Word, Excel & PowerPoint skills for office and academic work.</p></div><span class="tag">Foundation</span></div>
+    <div class="card"><div><h3>Python Programming</h3><p>Learn modern coding, logic building, and real-world scripting from basics.</p></div><span class="tag">Coding</span></div>
+    <div class="card"><div><h3>C / C++</h3><p>Core programming fundamentals ideal for PUC, diploma & degree students.</p></div><span class="tag">Academic & Tech</span></div>
+    <div class="card"><div><h3>Graphic Designing</h3><p>Logos, posters, social media creatives, and visual branding tools.</p></div><span class="tag">Creative</span></div>
+    <div class="card"><div><h3>DTP</h3><p>Desktop Publishing for print layouts, brochures, invitations & Kannada/English typing.</p></div><span class="tag">Print & Media</span></div>
+    <div class="card"><div><h3>Basic Computer</h3><p>Computer fundamentals, Windows, internet, email & digital literacy.</p></div><span class="tag">Beginners</span></div>
+    <div class="card"><div><h3>Kids Coding & AI</h3><p>Fun, interactive coding and AI basics designed for children aged 5–14 years.</p></div><span class="tag">Ages 5–14</span></div>
+    <div class="card"><div><h3>English Typing</h3><p>Improve keyboard accuracy and speed for government and private exams.</p></div><span class="tag">Skill Builder</span></div>
+  </div>
+</section>
+
+<section id="branches" style="background:#f4f8fd">
+  <h2 class="section-title">Our Branches | ನಮ್ಮ ಶಾಖೆಗಳು</h2>
+  <p class="section-sub">Visit your nearest KICT centre in Mysuru for a free career counselling session</p>
+  <div class="branches">
+    <div class="branch-card">
+      <h3>📍 Branch 1 – Udayagiri</h3>
+      <p><strong>Karnataka Infotech</strong></p>
+      <p>MG Road, Near Nehar Park</p>
+      <p>Udayagiri, Mysuru</p>
+      <p>🕒 Mon – Sat: 9:00 AM – 8:00 PM</p>
+      <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=Nehar+Park+Udayagiri+Mysuru" target="_blank">View on Google Maps</a>
+    </div>
+    <div class="branch-card">
+      <h3>📍 Branch 2 – Raghavendra Nagar</h3>
+      <p><strong>Karnataka Infotech</strong></p>
+      <p>1st Main Road, Near Kendriya Vidyalaya School</p>
+      <p>Raghavendra Nagar, Mysuru</p>
+      <p>🕒 Mon – Sat: 9:00 AM – 8:00 PM</p>
+      <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=Kendriya+Vidyalaya+Raghavendra+Nagar+Mysuru" target="_blank">View on Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<section id="enquire">
+  <h2 class="section-title">Quick Course Enquiry</h2>
+  <p class="section-sub">Select your course and branch below to send an instant enquiry on WhatsApp</p>
+  <div class="enquiry-box">
+    <form onsubmit="sendWhatsApp(event)">
+      <div class="form-group">
+        <label for="studentName">Student Name</label>
+        <input type="text" id="studentName" placeholder="Enter your name" required>
+      </div>
+      <div class="form-group">
+        <label for="courseSelect">Select Course</label>
+        <select id="courseSelect">
+          <option value="Tally Prime + GST">Tally Prime + GST</option>
+          <option value="Advanced Excel">Advanced Excel</option>
+          <option value="MS Office">MS Office</option>
+          <option value="Python Programming">Python Programming</option>
+          <option value="C / C++">C / C++</option>
+          <option value="Graphic Designing">Graphic Designing</option>
+          <option value="DTP">DTP</option>
+          <option value="Basic Computer">Basic Computer</option>
+          <option value="Kids Coding & AI">Kids Coding & AI (5–14 Years)</option>
+          <option value="English Typing">English Typing</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="branchSelect">Preferred Branch</label>
+        <select id="branchSelect">
+          <option value="Udayagiri (Near Nehar Park)">Udayagiri (Near Nehar Park)</option>
+          <option value="Raghavendra Nagar (Near Kendriya Vidyalaya)">Raghavendra Nagar (Near Kendriya Vidyalaya)</option>
+        </select>
+      </div>
+      <button type="submit" class="btn" style="width:100%">Send Enquiry via WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <h2>Contact Us</h2>
+  <p>Admissions Open Now! Call or WhatsApp for Fee Details & Batch Timings</p>
+  <a class="phone-link" href="tel:+918660211540">📞 8660211540</a><br>
+  <a class="btn" href="https://wa.me/918660211540" target="_blank">Chat on WhatsApp</a>
+</section>
+
+<footer>
+  <p>© 2026 Karnataka Infotech | Computer Training Centre, Mysuru</p>
+  <p style="margin-top:5px;font-size:13px">Udayagiri & Raghavendra Nagar</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/918660211540" target="_blank">💬 WhatsApp</a>
+
+<script>
+function sendWhatsApp(e) {
+  e.preventDefault();
+  const name = document.getElementById('studentName').value.trim();
+  const course = document.getElementById('courseSelect').value;
+  const branch = document.getElementById('branchSelect').value;
+  const msg = `Hello KICT!%0AName: ${encodeURIComponent(name)}%0ACourse: ${encodeURIComponent(course)}%0ABranch: ${encodeURIComponent(branch)}%0AI would like to know fee & batch details.`;
+  window.open(`https://wa.me/918660211540?text=${msg}`, '_blank');
+}
+</script>
+
+</body>
+</html>
